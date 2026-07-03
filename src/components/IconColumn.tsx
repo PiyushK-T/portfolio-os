@@ -25,7 +25,7 @@ export default function IconColumn() {
               break;
 
             case "resume":
-              openWindow("pdf", "Resume.pdf", `${import.meta.env.BASE_URL}assets/resume.pdf`);
+              openWindow("pdf", "Resume.pdf", "/assets/resume.pdf");
               break;
 
             case "about":

@@ -19,6 +19,11 @@ export type FAQAction =
 export type FAQItem = {
   question: string;
   action: FAQAction;
+//  action:
+//     | { type: "text"; answer: string }
+//     | { type: "link"; url: string }
+//     | { type: "pdf"; file: string }
+//     | { type: "window"; window: string };
 };
 
 export type FAQCategory = {
@@ -147,7 +152,7 @@ export const faq: FAQCategory[] = [
         question: "Can I view your resume?",
         action: {
           type: "pdf",
-          file: `${import.meta.env.BASE_URL}assets/resume.pdf`,
+          file: "/assets/resume.pdf",
         },
       },
       {
