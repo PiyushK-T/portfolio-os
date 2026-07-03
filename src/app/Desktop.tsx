@@ -13,7 +13,7 @@ export default function Desktop() {
       <div
         className="w-screen h-screen relative overflow-hidden animate-fadeIn"
         style={{
-          backgroundImage: "url('/assets/wallpaper.png')",
+          backgroundImage: `url(${import.meta.env.BASE_URL}assets/wallpaper.png)`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
