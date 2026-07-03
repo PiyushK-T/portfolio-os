@@ -3,6 +3,7 @@ import TextFileViewer from "../apps/TextFileViewer";
 import Terminal from "../apps/Terminal";
 import SystemApp from "../apps/system/SystemApp";
 import PdfViewer from "../apps/PdfViewer";
+import HelpCenter from "../apps/help/HelpCenter";
 
 type Props = {
   window: any;
@@ -26,6 +27,9 @@ export default function WindowRegistry({ window }: Props) {
       return (
         <PdfViewer file={window.content || "/assets/resume.pdf"} />
       );
+
+    case "help":
+      return <HelpCenter />;
 
     default:
       return (

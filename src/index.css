@@ -68,3 +68,45 @@ body {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
+
+/* Hide scrollbar but keep scrolling */
+/* .hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+} */
+
+/* Firefox */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #00ff66 #050505;
+}
+
+/* Chrome / Edge */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+  border-left: 1px solid rgba(0,255,102,.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0,255,102,.55);
+  border: 1px solid rgba(0,255,102,.8);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff66;
+}
+
+::-webkit-scrollbar-corner {
+  background: #050505;
+}

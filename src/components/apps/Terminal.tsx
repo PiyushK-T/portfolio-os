@@ -180,7 +180,7 @@ setHistory((prev) => [
     >
       <div 
         ref={terminalRef}
-        className="flex-1 overflow-y-auto p-4 text-xs whitespace-pre-wrap"
+        className="flex-1 overflow-y-auto hide-scrollbar p-4 text-xs whitespace-pre-wrap"
       >
         {history.map((line, index) => (
           <div key={index}>{line}</div>

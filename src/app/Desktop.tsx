@@ -9,21 +9,34 @@ export default function Desktop() {
   const hasWindows = windows.length > 0;
 
   return (
-    <div className="w-screen h-screen relative overflow-hidden animate-fadeIn">
-
+    // <div className="w-screen h-screen relative overflow-hidden animate-fadeIn">
+      <div
+        className="w-screen h-screen relative overflow-hidden animate-fadeIn"
+        style={{
+          backgroundImage: "url('/assets/wallpaper.png')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
       {/* BACKGROUND */}
       <div
         className={`absolute inset-0 transition-all duration-300 ${
-          hasWindows ? "blur-[2px] brightness-50" : ""
+          hasWindows ? "blur-[2px] brightness-75" : ""
         }`}
       >
-        <div className="absolute inset-0 bg-black" />
+        {/* wallpaper base is already on parent */}
 
+        {/* subtle dark overlay instead of full black */}
+        <div className="absolute inset-0 bg-black/40" />
+
+        {/* grid */}
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#00ff6630_1px,transparent_1px)] [background-size:18px_18px]" />
       </div>
 
       {/* DESKTOP LAYER */}
       <div className="relative z-10 w-screen h-screen">
+        {/* <div className="absolute inset-0 bg-black/40" /> */}
         <IconColumn />
 
         {windows.map((w) => (

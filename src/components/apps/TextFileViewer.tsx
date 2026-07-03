@@ -32,7 +32,7 @@ export default function TextFileViewer({
 
   return (
     <div
-      className="h-full overflow-y-auto whitespace-pre-wrap p-5 text-xs leading-relaxed text-[#00ff66]"
+      className="h-full overflow-y-auto hide-scrollbar whitespace-pre-wrap p-5 text-xs leading-relaxed text-[#00ff66]"
       style={{
         fontFamily: '"HomeVideo", monospace',
       }}

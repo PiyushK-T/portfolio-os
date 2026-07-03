@@ -23,7 +23,8 @@ export type WindowType =
   | "textfile"
   | "terminal"
   | "system"
-  | "pdf";
+  | "pdf"
+  | "help";
 
 export type WindowItem = {
   id: string;

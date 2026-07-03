@@ -82,7 +82,7 @@ export default function SystemApp() {
       </div>
 
       {/* CONTENT */}
-      <div className="flex-1 overflow-y-auto p-3 text-xs whitespace-pre-wrap">
+      <div className="flex-1 overflow-y-auto hide-scrollbar p-3 text-xs whitespace-pre-wrap">
         {tab === "overview" && (
           <div className="space-y-2">
             <div>Status: ONLINE</div>
