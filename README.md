@@ -1,75 +1,205 @@
-# React + TypeScript + Vite
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwindcss)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🖥️ Portfolio OS
 
-Currently, two official plugins are available:
+> **A browser-based operating system that doubles as my software engineering portfolio.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Instead of scrolling through another portfolio website, visitors can explore my work through an interactive desktop environment featuring a terminal, file explorer, system monitor, draggable windows, and more.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Preview
 
-## Expanding the ESLint configuration
+<p align="center">
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+<img src="./public/assets/demo.gif" width="900"/>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+</p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ✨ Features
 
+### 🖥 Desktop Environment
+
+- Interactive desktop UI
+- Draggable windows
+- Window focus & layering
+- Retro CRT-inspired design
+- Animated desktop loading
+
+---
+
+### 📁 File Explorer
+
+Browse my portfolio like a real file system.
+
+Includes:
+
+- Project documentation
+- Skills
+- Experience
+- Contact information
+- Social links
+- About this portfolio
+
+---
+
+### 💻 Terminal
+
+A fully interactive terminal supporting commands such as:
+
+```bash
+help
+about
+skills
+resume
+contact
+github
+linkedin
+projects
+files
+pwd
+ls
+clear
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The terminal behaves like a real shell and serves as an alternate way to navigate the portfolio.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 📊 System Monitor
 
+A built-in monitoring utility displaying:
+
+- Live event logs
+- Window activity
+- System uptime
+- OS statistics
+- Developer activity
+
+---
+
+### 📄 Resume Viewer
+
+Open my resume directly from the desktop.
+
+---
+
+### ❓ Help Center
+
+A searchable FAQ containing information about:
+
+- Me
+- My projects
+- Skills
+- Resume
+- Contact information
+- Portfolio architecture
+- Fun easter eggs
+
+---
+
+### 📂 Projects
+
+Each project contains structured documentation including:
+
+- Overview
+- Features
+- Architecture
+- Tech Stack
+- Links
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### State Management
+
+- Zustand
+
+### Animation
+
+- Framer Motion
+
+### Deployment
+
+- GitHub Pages
+- GitHub Actions
+
+---
+
+## 🎯 Why I Built This
+
+I wanted to build something that people would actually remember.
+
+Instead of presenting projects in a traditional scrolling portfolio, I designed an experience where visitors can interact with the website like a lightweight operating system.
+
+The goal was to combine UI engineering, frontend architecture, and creativity into a single project that reflects how I enjoy building software.
+
+---
+
+## 🚀 Running Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/PiyushK-T/portfolio-os.git
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build:
+
+```bash
+npm run build
+```
+
+---
+
+## 🌐 Live Demo
+
+👉 https://piyushk-t.github.io/portfolio-os/
+
+---
+
+## 📬 Contact
+
+**Email**
+
+📧 piyushkataktalware@gmail.com
+
+**LinkedIn**
+
+https://linkedin.com/in/piyush-kataktalware
+
+**GitHub**
+
+https://github.com/PiyushK-T
+
+---
+
+## ⭐ If you enjoyed this project
+
+Leave a ⭐ on the repository!

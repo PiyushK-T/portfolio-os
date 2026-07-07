@@ -1,7 +1,7 @@
-import Desktop from "./app/Desktop";
-// import BootManager from "./components/boot/BootManager";
+// import Desktop from "./app/Desktop";
+import BootManager from "./components/boot/BootManager";
 
 export default function App() {
-  return <Desktop />;
-  // return <BootManager />;
+  // return <Desktop />;
+  return <BootManager />;
 }
