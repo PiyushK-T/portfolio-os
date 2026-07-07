@@ -152,7 +152,7 @@ export const faq: FAQCategory[] = [
         question: "Can I view your resume?",
         action: {
           type: "pdf",
-          file: "/assets/resume.pdf",
+          file: "./assets/resume.pdf",
         },
       },
       {

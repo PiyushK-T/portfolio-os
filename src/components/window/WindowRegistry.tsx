@@ -25,7 +25,7 @@ export default function WindowRegistry({ window }: Props) {
 
     case "pdf":
       return (
-        <PdfViewer file={window.content || "/assets/resume.pdf"} />
+        <PdfViewer file={window.content || "./assets/resume.pdf"} />
       );
 
     case "help":
